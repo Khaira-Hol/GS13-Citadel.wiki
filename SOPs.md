@@ -8,7 +8,7 @@ Extreme or repeated SOP breaches may result in jobbans.
 
 *All crew are **required** to follow this standard operating procedure, regardless of their assignment on station.*
 
-1. You are required to follow the **chain of command**(need link). The head of your department is the person above you. This is followed by the Captain. After that, Central Command officers. You are required to follow the orders of those directly above you. Orders should be passed in a straight line, down through the chain of command. A captain should not, for example, be ordering the individual members of a department with an active head of staff.  
+1. You are required to follow the [**chain of command**](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Appendix). The head of your department is the person above you. This is followed by the Captain. After that, Central Command officers. You are required to follow the orders of those directly above you. Orders should be passed in a straight line, down through the chain of command. A captain should not, for example, be ordering the individual members of a department with an active head of staff.  
    1. Service \> Head of Personnel \> Captain \> CC  
    2. Cargo \> Quartermaster \> Captain \> CC  
    3. Engineering \> Chief Engineer \> Captain \> CC  
