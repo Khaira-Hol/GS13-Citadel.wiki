@@ -11,3 +11,5 @@
 [Conclusion and Acknowledgements](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Conclusion_Acknowledgement)
 
 [Glossary](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Glossary)
+
+[Appendix](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Appendix)
