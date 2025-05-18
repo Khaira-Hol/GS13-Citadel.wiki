@@ -1,5 +1,19 @@
 # Gain Station 13 Rules
 
+## Table of Contents
+
+- [Gain Station 13 Rules](#gain-station-13-rules)
+   * [R0: Admin Discretion](#r0-admin-discretion)
+   * [R1: Respect & Civility](#r1-respect--civility)
+   * [R2: Roleplay](#r2-roleplay)
+   * [R3: Character Restrictions](#r3-character-restrictions)
+   * [R4: Content + Consent](#r4-content--consent)
+   * [R5: Metacommunications](#r5-metacommunications)
+   * [R6: Powergaming](#r6-powergaming)
+   * [R7: Standard Operating Procedure (SOP)](#r7-standard-operating-procedure-sop)
+   * [R8: Ghost Roles](#r8-ghost-roles)
+   * [R9: General Conduct](#r9-general-conduct)
+
 ## R0: Admin Discretion
 
 The rules are not an all-encompassing book of law. There are some areas that may not be covered here. For that reason, all players are expected to follow the **spirit** of the rules, guidelines, and SOP listed here. If you want to/are doing something and are uncertain as to whether or not it is against the rules, contact an admin for guidance.

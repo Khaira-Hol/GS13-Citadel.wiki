@@ -1,5 +1,15 @@
 # Gain Station 13 Guidelines
 
+## Table of Contents
+
+- [Gain Station 13 Guidelines](#gain-station-13-guidelines)
+   * [G0: Support](#g0-support)
+   * [G1: Consideration](#g1-consideration)
+   * [G2: RP is **Not** Protected](#g2-rp-is-not-protected)
+   * [G3: Being a Nuisance](#g3-being-a-nuisance)
+      + [G3.1: Simplemobbing](#g31-simplemobbing)
+   * [G4: ERP Etiquette](#g4-erp-etiquette)
+
 ## G0: Support
 
 GS13 attracts many new players, for whom GS13 will be their very first experience with SS13. While mentors are available to assist them, all players are encouraged to assist newcomers.
