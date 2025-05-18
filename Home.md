@@ -77,11 +77,11 @@ The major rules docs can be navigated to via the sidebar, but the bottom of each
     <summary>Security SOPs</summary>
 
 - [Security Overview](https://github.com/Khaira-Hol/GS13-Citadel/wiki/SOPs#security-sop)
-- [All Security Personnel](https://github.com/Khaira-Hol/GS13-Citadel/wiki/SOPs#all-security-personnel)
-- [Security Officer](https://github.com/Khaira-Hol/GS13-Citadel/wiki/SOPs#security-officer)
-- [Warden](https://github.com/Khaira-Hol/GS13-Citadel/wiki/SOPs#warden)
-- Security Cadet (To-Do)
-- [Prisoner](https://github.com/Khaira-Hol/GS13-Citadel/wiki/SOPs#prisoner)
+    - [All Security Personnel](https://github.com/Khaira-Hol/GS13-Citadel/wiki/SOPs#all-security-personnel)
+    - [Security Officer](https://github.com/Khaira-Hol/GS13-Citadel/wiki/SOPs#security-officer)
+    - [Warden](https://github.com/Khaira-Hol/GS13-Citadel/wiki/SOPs#warden)
+    - Security Cadet (To-Do)
+    - [Prisoner](https://github.com/Khaira-Hol/GS13-Citadel/wiki/SOPs#prisoner)
 
 </details>
 
