@@ -29,3 +29,11 @@ For new players, there are numerous terms and short-hands that might be confusin
 * Singulo: “Singularity Engine”  
 * Tesla: “Tesla Engine”  
 * ORM: Ore Redemption Machine
+
+---
+
+➡ [Next (Appendix)](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Appendix)
+
+⬅ [Previous (SOPs)](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Conclusion_Acknowledgement)
+
+🏠 [Home](https://github.com/Khaira-Hol/GS13-Citadel/wiki)

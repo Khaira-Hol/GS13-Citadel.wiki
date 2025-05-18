@@ -13,3 +13,9 @@ This document is broken into three major parts: Rules, Guidelines, and Standard 
 **Guidelines** - Common behaviors which are expected of many players, but are not required. Disregarding guidelines aren’t typically grounds for any sort of admin intervention, but someone who routinely disregards multiple guidelines may be approached about their behavior and asked to make adjustments for the continued enjoyment of everyone else.
 
 **Standard Operating Procedure (SOP)** - A job-by-job expectation of duties which are different for every departmental position on station. SOPs ensure that those taking on jobs are actually fulfilling them. Violation of SOPs can result in administrative action ranging from warnings to job bans. While it isn’t required to know the SOP for every single department, you must know the SOP of the department you’re working in.
+
+---
+
+➡ [Next (Rules)](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Rules)
+
+🏠 [Home](https://github.com/Khaira-Hol/GS13-Citadel/wiki)

@@ -362,7 +362,7 @@ GATO stations are occasionally staffed with less than an ideal number of crew an
    - Code Blue and above: weapons may be visible.  
    - The contents of the armory are distributed at the Warden’s discretion.
 
-   ### Security Officer
+### Security Officer
 
 1. You are responsible for upholding **space law**, and detaining those in violation of it regardless of rank, seniority, etc.  
 2. Except in cases of violent offenders, you are required to at least broadly cite what space law has been violated before initiating an arrest.  
@@ -381,8 +381,6 @@ GATO stations are occasionally staffed with less than an ideal number of crew an
 7. You are responsible for the reasonable and humane treatment of detainees and prisoners.  
 8. You are responsible for responding to calls for assistance and maintaining an active presence to deter threats.
 
-   
-
 ### Warden
 
 1. You are responsible for prisoners, both in permanent holding and within the brig, and ensuring that their sentences are carried out in full.  
@@ -394,8 +392,7 @@ GATO stations are occasionally staffed with less than an ideal number of crew an
 5. You are responsible for conducting thorough searches of every prisoner’s belongings, including pockets, PDA slots, coat pockets, suit storage, etc.  
 6. Suspects of capital crimes are entitled to a trial upon request, provided a lawyer and the HOP or another head of staff are available.  
    
-
-   ### Detective
+### Detective
 
 1. You are responsible for aiding security by examining crime scenes, collecting evidence, questioning witnesses, and identifying suspects.  
    - You are responsible for ensuring that evidence is not tampered with, disturbed, or otherwise rendered inadmissible through your own negligence.  
@@ -403,8 +400,7 @@ GATO stations are occasionally staffed with less than an ideal number of crew an
 3. With permission of the HoS, you are permitted to conduct undercover investigations. You must, however, have your security ID on hand at all times.  
 4. You may join the security team during patrols, responses, etc, assuming there are no ongoing investigations.  
    
-
-   ### Head of Security
+### Head of Security
 
 1. You are responsible for managing all aspects of the security department, including all of the roles listed above.  
 2. Be sure to exhibit a strong working knowledge of **Space Law**.  
@@ -564,3 +560,11 @@ Captain ➡ Head of Personnel ➡ Research Director ➡ Chief Medical Officer �
 1. All crew must move to central parts of the station.  
 2. Engineers must employ, if available, either anti-meteor turrets or shields to protect the station and its personnel along with repairs of any salvageable damage to the station.  
 3. Shuttle must be called if the station becomes unsalvageable.
+
+---
+
+➡ [Next (Conclusion And Acknowledgements)](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Conclusion_Acknowledgement)
+
+⬅ [Previous (Guidelines)](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Guidelines)
+
+🏠 [Home](https://github.com/Khaira-Hol/GS13-Citadel/wiki)

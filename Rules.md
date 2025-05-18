@@ -196,3 +196,11 @@ A broader list of other rules which don’t really fit in anywhere else. These s
 9. When leaving a shift, do not leave restricted equipment, IDs, PDAs, or otherwise vital equipment in a pile outside of the CC teleporters / cryo. Leave department-specific equipment secured in your department, and keep your PDA and ID on your person when entering the teleporter / cryo.
 
 10. Do not self sabotage or grief. This includes clearing all the chemist’s recipes from their chem dispenser for no reason, randomly killing yourself, or closing valves on the SM with the intent to cause a delamination.
+
+---
+
+➡ [Next (Guidelines)](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Guidelines)
+
+⬅ [Previous (Preamble)](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Preamble)
+
+🏠 [Home](https://github.com/Khaira-Hol/GS13-Citadel/wiki)

@@ -72,3 +72,11 @@ When engaging in ERP, you should consider the following:
 Outside parties should also attempt to be respectful of those engaged in ERP. If you walk into a maintenance closet, dormitory room, or other space which could be considered “private”, respect their space. If you absolutely need something inside of the room, retrieve it and leave.
 
 Also be aware that while others ERPing inside of high traffic/active areas are not entitled to peace or privacy, this does not give you free reign to disrupt their ERP for the sheer sake of disrupting it.
+
+---
+
+➡ [Next (SOPs)](https://github.com/Khaira-Hol/GS13-Citadel/wiki/SOPs)
+
+⬅ [Previous (Rules)](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Rules)
+
+🏠 [Home](https://github.com/Khaira-Hol/GS13-Citadel/wiki)
