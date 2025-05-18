@@ -6,7 +6,7 @@ This wiki serves as a resource center for rules, guidelines, standard operating 
 
 [Start at the preamble here!](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Preamble)
 
-The major rules docs can be navigated to via th
+The major rules docs can be navigated to via the sidebar, but the bottom of each page provides links to go back, forward, or to return to this home page.
 
 
 ## Quick Links
