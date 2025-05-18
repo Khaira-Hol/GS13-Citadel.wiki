@@ -13,3 +13,9 @@
 [Glossary](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Glossary)
 
 [Appendix](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Appendix)
+
+## GS13 Related Content
+- TBA
+
+## Guides
+- TBA
