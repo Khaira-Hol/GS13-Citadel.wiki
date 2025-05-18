@@ -18,8 +18,6 @@ This document took many hours of research, drafting, messaging, and coordination
 
 ---
 
----
-
 ➡ [Next (Glossary)](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Glossary)
 
 ⬅ [Previous (SOPs)](https://github.com/Khaira-Hol/GS13-Citadel/wiki/SOPs)
