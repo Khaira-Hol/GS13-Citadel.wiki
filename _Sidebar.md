@@ -18,4 +18,4 @@
 - TBA
 
 ## Guides
-[Contributor Guide](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Contributor_Guide)
+- Contributor Guide (In Rework)
