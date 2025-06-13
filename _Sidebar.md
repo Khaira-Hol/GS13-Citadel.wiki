@@ -15,7 +15,7 @@
 [Appendix](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Appendix)
 
 ## GS13 Related Content
-- TBA
+[Space Law](https://github.com/Khaira-Hol/GS13-Citadel/wiki/GATO_Laws)
 
 ## Guides
-- Contributor Guide (In Rework)
+Contributor Guide (In Rework)
