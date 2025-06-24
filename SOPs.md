@@ -15,6 +15,7 @@
       + [Lawyer](#lawyer)
       + [Chaplain](#chaplain)
       + [Clown](#clown)
+      + [Mime](#mime)
       + [Head of Personnel](#head-of-personnel)
    * [Supply SOP](#supply-sop)
       + [Cargo Technician](#cargo-technician)
@@ -195,7 +196,9 @@ GATO stations are occasionally staffed with less than an ideal number of crew an
 2. You are still required (but not expected) to follow space law in this pursuit.  
    1. Note that your unique position and expectation of shrugging at the suggestion of law does not mean you are enabled to pick up a security officer’s weapon and begin executing crew. Your antics are still expected to be “funny”, not psychotically homicidal.  
 3. Make the Honkmother proud.  
-   Mime  
+   
+### Mime
+
 1. You are responsible for entertaining the crew, as the silent counterpart of the clown.  
 2. You are still required (but not expected) to follow space law in this pursuit.  
    1. Note that your unique position and expectation of shrugging at the suggestion of law does not mean you are enabled to pick up a security officer’s weapon and begin executing crew. Your antics are still expected to be “funny”, not psychotically homicidal.  
