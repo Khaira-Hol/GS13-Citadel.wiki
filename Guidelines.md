@@ -12,7 +12,7 @@
 
 ## G0: Support
 
-GS13 attracts many new players, for whom GS13 will be their very first experience with SS13. While mentors are available to assist them, all players are encouraged to assist newcomers.
+GS13 attracts many new players, for whom GS13 will be their very first experience with SS13. For some, it might be their first _roleplaying_ experience, too! While mentors are available to assist them, all players are encouraged to assist newcomers with game mechanics and roleplay techniques when they can.
 
 If your department has an intern, offer to teach them or ask if they have any questions. If you notice someone is struggling, regardless of their rank or role, reach out to them (IC or LOOC) and ask if they need assistance.
 
