@@ -30,6 +30,12 @@ Before cryoing or logging out during an active shift, please ensure your workspa
 
 Leaving departments in a mess can be detrimental to the experience of other players. In some cases, it can also result in accidents from misuse of equipment depending on what was left out. At the very least, packing the mess into a locker is preferable to leaving out equipment, materials, etc.
 
+### G1.1: EORG Consideration (Tentative)
+
+EORG (End of Round Grief) should be kept inside centcomm, which is outside and away from the shuttle. Similarly, if you wish to continue your roleplay peacefully, then you should remain on the shuttle.
+
+As such, if you're participating in EORG, don't be unfair! Ducking into the shuttle for cover unfairly benefits you while also drawing some fire towards folks that aren't interested in EORG. Similarly, if you're avoiding EORG, stay out of centcomm and be mindful of the areas close to the shuttle exits! EORG and non-EORG players ought to keep as wide a berth as possible.
+
 ## G2: RP is **Not** Protected
 
 While roleplay is a large part of GS13, please ensure you place your job above RP interactions.
