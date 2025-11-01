@@ -22,4 +22,4 @@ Contributor Guide (In Rework)
 
 ## WIP Documents
 
-[Ghost Role SOPs](ghostrole_sops.md)
+[Ghost Role SOPs](https://github.com/Khaira-Hol/GS13-Citadel/wiki/ghostrole_sops)
