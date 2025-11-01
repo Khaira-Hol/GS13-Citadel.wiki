@@ -19,3 +19,7 @@
 
 ## Guides
 Contributor Guide (In Rework)
+
+## WIP Documents
+
+[Ghost Role SOPs](ghostrole_sops.md)
