@@ -18,7 +18,10 @@
 [Space Law](https://github.com/Khaira-Hol/GS13-Citadel/wiki/GATO_Laws)
 
 ## Guides
+
 Contributor Guide (In Rework)
+
+[Security Guide](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Security_Guide)
 
 ## WIP Documents
 
