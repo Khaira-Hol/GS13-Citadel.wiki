@@ -42,6 +42,7 @@
       + [Warden](#warden)
       + [Detective](#detective)
       + [Head of Security](#head-of-security)
+      + [Departmental Guards](#departmental-guards)
       + [Prisoner](#prisoner)
    * [Silicon SOP](#silicon-sop)
       + [AI](#ai)
@@ -54,10 +55,9 @@
    * [Alert Levels](#alert-levels)
       + [Code Green](#code-green)
       + [Code Blue](#code-blue)
+      + [Code Amber](#code-amber)
       + [Code Red](#code-red)
-      + [Code Gamma](#code-gamma)
       + [Code Delta](#code-delta)
-      + [Code Epsilon](#code-epsilon)
    * [Emergencies](#emergencies)
       + [Evacuation or Transfer  ](#evacuation-or-transfer)
       + [Fire and Other Environmental Hazards](#fire-and-other-environmental-hazards)
@@ -359,44 +359,42 @@ GATO stations are occasionally staffed with less than an ideal number of crew an
 
 ## Security SOP
 
-*Security are the peacekeepers and mischief managers of the station, ensuring the crew are following space law and that intruders are removed or erased from the station. Agents of the law are rarely ever looked upon favorably by the station at large, but you don’t care\! You’ve got the big zappy-wacky stick, and they don’t\!* 
+*Security are the peacekeepers and mischief managers of the station, ensuring everyone is following space law and that intruders are dealt with on the station. Agents of the law are rarely ever looked upon favorably by the station at large, but you don’t care\! You’ve got the big zappy-wacky stick, and they don’t\!* 
 
 ### All Security Personnel
 
 1. How you carry or wear your weapons depends on the current alert level:  
    - Code Green: weapons are kept holstered and hidden unless an emergency or incident calls for it (like an altercation turning into resisting arrest).  
    - Code Blue and above: weapons may be visible.  
-   - The contents of the armory are distributed at the Warden’s discretion.
+   - Refer to Alert Levels to determine what weapons can be carried.
+2. You are responsible for the reasonable and humane treatment of detainees and prisoners.
 
 ### Security Officer
 
-1. You are responsible for upholding **space law**, and detaining those in violation of it regardless of rank, seniority, etc.  
+1. Maintain peace under guidance of HoS, use Space Law to resolve peace-disrupting behavior when brought to you or severe enough to warrant it.  
 2. Except in cases of violent offenders, you are required to at least broadly cite what space law has been violated before initiating an arrest.  
    - A more specific citation should be provided on imprisonment and logged in their security file.  
 3. You are responsible for protecting GATO assets and crew from harm from both inside and outside forces.  
-4. You are permitted to carry a disabler, flash, flashbang, stun baton, and pepper spray.  
-5. Weapons must remain holstered unless escalation demands they be drawn.  
-6. You are responsible for exercising reasonable force proportionate to the incident.  
-   - If a suspect is non-violent and not fleeing, you are required to attempt to peacefully de-escalate and detain.  
-      - In this instance, the suspect must be escorted to the brig without the use of handcuffs or incapacitation.  
-   - If a suspect is aggressive, non-compliant, or fleeing, non-lethal force is to be deployed, and the suspect detained.  
-   - If a suspect threatens lethal harm to the officer or to other crew members, or poses a threat to crew by fleeing, lethal force may be deployed to detain the suspect.  
-      - Suspects must be rendered aid after the threat has been dealt with and the suspect has been restrained.  
-   - Known, identified threats to the station may be dealt with as necessary regardless of escalation procedures.  
-      - Eg, a known syndicate agent may be acted upon with lethal or non-lethal force regardless of their apparent threat.  
-7. You are responsible for the reasonable and humane treatment of detainees and prisoners.  
+4. "Equip yourself appropriately according to the current situation and alert level. By default, you are permitted to carry a disabler, flash, flashbang, stun baton, and pepper spray. See Alert Levels and Emergencies for more details." 
+5. Weapons must remain holstered unless escalation demands they be drawn.
+6. Patrol the station to make sure that crew is not at risk 
+7. You are responsible for exercising reasonable force proportionate to the incident.
+   - Refer to the **[Security Guide V2](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Security_Guide#procedures)** on how to proceed with resolving incidents.
+   - Detain criminals, collect fines, and administer ‘corrective behavior’.
+   - De-escalate situations to the best of your ability.
 8. You are responsible for responding to calls for assistance and maintaining an active presence to deter threats.
 
 ### Warden
 
-1. You are responsible for prisoners, both in permanent holding and within the brig, and ensuring that their sentences are carried out in full.  
-2. You are responsible for issuing equipment, both lethal and nonlethal, to security.  
-   - In a **Code Green** only non-lethal equipment may be distributed.  
-   - In a **Code Blue or above** lethal equipment may be distributed.  
+1. You are responsible for prisoners, both in permanent holding and within the brig, and ensuring that their sentences are carried out in full. Ensure wanted people have charges pressed against them where needed.
+2. You are responsible for issuing armory equipment, both lethal and nonlethal, to security.   
 3. You are responsible for the abuse or misuse of the contents of the armory, and ensuring that they are secured and accounted for.  
 4. You are responsible for ensuring the reasonable and humane treatment of prisoners, as well as ensuring the timely release of those temporarily imprisoned.  
 5. You are responsible for conducting thorough searches of every prisoner’s belongings, including pockets, PDA slots, coat pockets, suit storage, etc.  
-6. Suspects of capital crimes are entitled to a trial upon request, provided a lawyer and the HOP or another head of staff are available.  
+6. Suspects of capital crimes are entitled to a trial upon request, provided a lawyer and the HOP or another head of staff are available.
+7. Make sure to the armory is properly stocked.
+8. Ensure officers have sufficient and appropriate gear for the task at hand.
+
    
 ### Detective
 
@@ -410,9 +408,24 @@ GATO stations are occasionally staffed with less than an ideal number of crew an
 
 1. You are responsible for managing all aspects of the security department, including all of the roles listed above.  
 2. Be sure to exhibit a strong working knowledge of **Space Law**.  
-3. You are responsible for knowledge of every SOP in your department, as you oversee the affairs of all security personnel.  
-4. Be sure security calls are answered and addressed by your officers.  
-5. Refer to **Command SOP** for a broader list of duties as a member of command.
+3. Maintain surface level knowledge of every SOP in your department, as you oversee the affairs of all security personnel.  
+4. Be sure security calls are answered and addressed by your officers.
+5. Determine the correct amount of force needed for situations.
+6. Inform the Captain and command of current security issues so that the station may raise or lower to the appropriate alert level.
+7. Maintain contact and communication with other command members, specifically with regards to any developing situation in their departments.
+8. Be on stand-by for if you’re needed as a negotiator between departments for developed situations. Remember that maintaining peace is the priority above all-else.
+9. Refer to **Command SOP** for a broader list of duties as a member of command.
+
+### Departmental Guards
+
+1. You are responsible for keeping the assigned area safe and it’s employees in good health.
+2. You answer to the head of your respective department. If the head is not present, you respond to HoS/Captain/Acting Captain.
+3. Remove or detain trespassers and disruptive individuals from the department.
+4. Respond to calls from your respective head or department members.
+5. Act in your department's stead to press charges against people threatening the productivity and safety of said department.
+6. Only in the case of an emergency, wse limited knowledge to aid the department (You are not to replace department members, but assist them on a basic level to keep the department running).
+7. You may join the security team during patrols, responses, etc, under the permission of your department head, if your department does not have one, permission may be granted by Captain/Acting captain.
+8. Follow the security officer SOP in regards to escalations, use of weapons/force, etc.
 
 ### Prisoner
 
@@ -488,39 +501,62 @@ Captain ➡ Head of Personnel ➡ Research Director ➡ Chief Medical Officer �
 
 ### Code Green
 
-1. All Clear Standard operating levels.  
-2. No immediate or clear threat to the station.  
-3. All departments may carry out work as normal.  
-4. Suit sensors are not required to be on.  
-5. Weapons worn by security are to be hidden except when in the case of an emergency.  
-6. Crew members may freely walk in the hallways.  
-7. AI/Cyborgs have no need to bolt down any secure areas.  
-8. Security must respect the privacy of crew members and no unauthorized searches are allowed.
++ All Clear Standard operating levels.  
++ No immediate or clear threat to the station.  
+
+1. All departments may carry out work as normal.  
+2. Suit sensors are not required to be on.  
+3. Weapons worn by security are to be hidden except when in the case of an emergency.  
+4. Crew members may freely walk in the hallways.  
+5. AI/Cyborgs have no need to bolt down any secure areas.  
+6. Handguns are permitted for officers to carry within their inventory; however, rifles, shotguns or otherwise are not.
+7. Officers may request rifles, shotguns, and other weapons, though they need to be stored safely in their personal storage locker or kept under concealed carry (do not flex your rifles on green shift).
+8. Security must have explicit permission from the relevant head before entering a department unless it involves immediate threats to health and safety (e.g. entering a department to rescue downed crewmates).
+9. Security can take breaks at will, though it is advised that you let others know via radio.
+10. Crew may not be searched unless caught engaging in crime or if there is a probable cause (evidence, facts and circumstances which would lead a cautious person to believe a crime is in progress, is about to committed, or has been committed).
+11. Arrests or corrective actions within departments for crimes 2xx and below require first contacting the head of the department (if the head is unavailable or dept head is lacking, contact a lawyer, HoP, CC representative or acting captain).
+12. The Warden may carry a long gun/primary weapon only while inside the brig or prison.
+13. Security may request mechs, excluding phason, but not use them.
 
 ### Code Blue
 
-1. Confirmed Threat Elevated alert level.  
-2. There are reports or other proof available to indicate that there is a threat to the station.  
-3. When a Centcom threat summary is received and printed at communication consoles), the blue alert level is applied.  
-4. Suit sensors are mandatory, but coordinate positions are not required.  
-5. Security may have weapons visible.  
-6. Crew members may be searched by security with probable cause.  
-7. AI/Cyborgs may bolt down high secure areas.  
-8. Energy guns, laser guns and riot gear are allowed to be given out to security personnel if the HoS or Warden agree.  
++ Occurs during confrimed suspicious activity such as break ins, theft, ongoing crimes of 2xx or lower.
++ There are reports or other proof available to indicate that there is malicious activity happening on station.
++ When a Centcom threat summary is received and printed at communication consoles), the blue alert level is applied.  
+
+1. Suit sensors are mandatory, but coordinate positions are not required.  
+2. Security may have weapons visible.  
+3. Long guns/primaries with non-lethal ammunition and energy guns capable of lethal and non-lethal modes may be deployed.
+4. Security may search people with approval from their relevant department head or the captain/acting captain.
+5. Security personnel can take a break but are expected to respond if called.
+6. AI/Cyborgs may bolt down high secure areas.
+
+### Code Amber
+
++ Occurs during confirmed active 3xx crimes or situations.
++ Otherwise: confirmed active hostiles on the station, no recorded 1. bombings, ongoing large scale sabotage, confirmed theft of a high-risk item.
+
+1. Security may be equipped with lethal primaries.
+2. Riot and Bulletproof gear may be handed out depending on threat.
+3. Mechs can be used by security.
+4. The HoS and Warden may distribute additional gear as needed.
+5. Security is authorized to do random searches and grid searches. When entering a department, inform the head of your entry.
+6. You are expected to drop all personal activity and return to active duty.
+
    
 ### Code Red
 
-1. Immediate Threat Maximum alert level.  
-2. There is an immediate threat to the station or severe damage.  
++ Occurs during confirmed active 4xx crimes with the perpetrator not in custody. Immediate maximum threat level.
++ There is an immediate threat to the station or severe damage.  
+
+1. The armory may be fully open \[NEED ELABORATION].
+2. All security gear may be open \[NEED ELABORATION].
 3. Martial Law is in effect.  
 4. Suit sensors are to be turned fully on at all times.  
-5. Security can raid departments and arrest any crew member deemed a threat to the station.  
-6. All crew members must remain in their departments.  
+5. Security can raid departments and arrest any crew member deemed a threat to the station.
+6. Crew are fully-permitted to both arm themselves and defend their departments \[NEED ELABORATION].
+6. All crew members must remain in their departments. 
 7. AI/Cyborgs may bolt down maintenance and airlocks leading to space.
-
-### Code Gamma
-
-1. (Coming Soon)
 
 ### Code Delta
 
@@ -530,10 +566,6 @@ Captain ➡ Head of Personnel ➡ Research Director ➡ Chief Medical Officer �
 4. Suit sensors are to be turned fully on at all times.  
 5. All orders from Heads of Staff and Security must be followed, any disobedience is punishable by death.  
 6. All crew members are to evacuate immediately, if possible.
-
-### Code Epsilon
-
-1. (Coming Soon)
 
 ## Emergencies
 
