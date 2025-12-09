@@ -103,3 +103,7 @@ The major rules docs can be navigated to via the sidebar, but the bottom of each
     - [Succession](https://github.com/Khaira-Hol/GS13-Citadel/wiki/SOPs#succession)
 
 </details>
+
+### Role Guides
+
+[Security Guide](https://github.com/Khaira-Hol/GS13-Citadel/wiki/Security_Guide)
