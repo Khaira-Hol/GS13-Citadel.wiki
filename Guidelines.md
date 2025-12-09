@@ -80,6 +80,12 @@ Outside parties should also attempt to be respectful of those engaged in ERP. If
 
 Also be aware that while others ERPing inside of high traffic/active areas are not entitled to peace or privacy, this does not give you free reign to disrupt their ERP for the sheer sake of disrupting it.
 
+## G5: Command Etiquette
+
+Be a role-model IC and OOC. As the head of a department, try to not actively talk down about your employers (GATO), don't harass crew members needlessly, and don't berate other departments unless you're certain of something. Be professional and courteous. Don't loud mode that the captain is a retard on general comms just because he did something you don't agree with. Act like how you would if you were in the shoes of your character and want to keep that job. This is an 18 plus server. We’re all adults here. We should act like it.
+
+Intentionally silly, rebellious, scatterbrained or disorganised characters make for very poor heads of staff.
+
 ---
 
 ➡ [Next (SOPs)](https://github.com/Khaira-Hol/GS13-Citadel/wiki/SOPs)
