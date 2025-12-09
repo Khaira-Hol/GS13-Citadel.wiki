@@ -10,6 +10,7 @@
    * [G3: Being a Nuisance](#g3-being-a-nuisance)
       + [G3.1: Simplemobbing](#g31-simplemobbing)
    * [G4: ERP Etiquette](#g4-erp-etiquette)
+   * [G5: Command Etiquette](g5-command-etiquette)
 
 ## G0: Support
 
