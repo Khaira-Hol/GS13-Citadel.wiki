@@ -549,12 +549,11 @@ Captain ➡ Head of Personnel ➡ Research Director ➡ Chief Medical Officer �
 + Occurs during confirmed active 4xx crimes with the perpetrator not in custody. Immediate maximum threat level.
 + There is an immediate threat to the station or severe damage.  
 
-1. The armory may be fully open \[NEED ELABORATION].
-2. All security gear may be open \[NEED ELABORATION].
-3. Martial Law is in effect.  
-4. Suit sensors are to be turned fully on at all times.  
-5. Security can raid departments and arrest any crew member deemed a threat to the station.
-6. Crew are fully-permitted to both arm themselves and defend their departments \[NEED ELABORATION].
+1. The armory may be fully open for security to take any necessary equipment.
+2. Martial Law is in effect.  
+3. Suit sensors are to be turned fully on at all times.  
+4. Security can raid departments and arrest any crew member deemed a threat to the station.
+5. Crew are permitted to both arm themselves and defend their departments from the perpetrators.
 6. All crew members must remain in their departments. 
 7. AI/Cyborgs may bolt down maintenance and airlocks leading to space.
 
